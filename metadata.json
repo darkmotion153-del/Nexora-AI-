@@ -1,0 +1,6 @@
+{
+  "name": "NEXORA AI",
+  "description": "Transforme tes vidéos. Multiplie tes possibilités. Plateforme SaaS de montage, sous-titrage, traduction et transformation vidéo par IA.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
